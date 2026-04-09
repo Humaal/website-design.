@@ -1,0 +1,34 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "print-color-adjust",
+          "user-select",
+          "text-align: -webkit-match-parent"
+        ]
+      }
+    ],
+    "axe/name-role-value": [
+      "default",
+      {
+        "button-name": "off"
+      }
+    ]
+  },
+  "browserslist": [
+    "defaults",
+    "not ie 11",
+    "not and_chr <= 146",
+    "not chrome <= 146",
+    "not edge <= 146",
+    "not firefox <= 148",
+    "not safari <= 26.3",
+    "not samsung <= 29",
+    "not opera <= 127"
+  ]
+}
